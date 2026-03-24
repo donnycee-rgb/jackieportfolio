@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jackline Kariuki — Financial Engineer</title>
+  <link rel="icon" type="image/png" href="Jackie-logo.png" />
+  <link rel="apple-touch-icon" href="Jackie-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <canvas id="particles"></canvas>
+
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <img src="Jackie-logo.png" alt="Jackline Kariuki" class="nav-logo-img" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <span class="theme-icon moon">🌙</span>
+        <span class="theme-icon sun">☀️</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <section id="hero">
+    <div class="hero-finance-bg"></div>
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+    <div class="hero-orb orb3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Internships &amp; Collaborations
+      </div>
+
+      <h1 class="hero-title">
+        <span class="line">Jackline</span>
+        <span class="line italic">Kariuki</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Financial Engineering Student &nbsp;&middot;&nbsp; JKUAT &nbsp;&middot;&nbsp; Year 2
+      </p>
+
+      <p class="hero-desc">
+        <span id="typingText"></span><span class="typing-cursor">|</span>
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">
+          <span>View My Work</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn-ghost">Let's Connect</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="12">0</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="8">0</span>
+          <span class="stat-label">Courses Done</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="4">0</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-image-wrap">
+      <div class="hero-image-frame">
+        <div class="frame-corner tl"></div>
+        <div class="frame-corner tr"></div>
+        <div class="frame-corner bl"></div>
+        <div class="frame-corner br"></div>
+        <img
+          src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80"
+          alt="Jackline Kariuki"
+          class="hero-img"
+          onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80'"
+        />
+        <div class="image-overlay"></div>
+      </div>
+
+      <div class="floating-card card-1">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+        <div>
+          <div class="fc-title">Risk Analysis</div>
+          <div class="fc-sub">Advanced Models</div>
+        </div>
+      </div>
+
+      <div class="floating-card card-2">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        <div>
+          <div class="fc-title">GPA 3.8+</div>
+          <div class="fc-sub">Academic Excellence</div>
+        </div>
+      </div>
+
+      <div class="floating-card card-3">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        <div>
+          <div class="fc-title">JKUAT</div>
+          <div class="fc-sub">Year 2 Student</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <section id="about" data-animate>
+    <div class="section-inner">
+      <div class="about-left">
+        <div class="about-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1596495578065-6e0763fa1178?w=500&q=80"
+            alt="About Jackline"
+            class="about-img"
+            onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=500&q=80'"
+          />
+          <div class="about-img-bg"></div>
+          <div class="about-tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Nairobi, Kenya
+          </div>
+        </div>
+      </div>
+
+      <div class="about-right">
+        <div class="section-label">About Me</div>
+        <h2 class="section-title">Turning Numbers Into <em>Narratives</em></h2>
+        <p class="about-text">
+          I'm Jackline Kariuki, a second-year Financial Engineering student at Jomo Kenyatta University of Agriculture and Technology (JKUAT). I sit at the intersection of mathematics, computing, and finance — building models that explain markets and tools that solve real problems.
+        </p>
+        <p class="about-text">
+          My passion lies in quantitative analysis, derivatives pricing, and applying machine learning to financial data. I believe African markets are the next frontier, and I'm here to be part of that story.
+        </p>
+
+        <div class="about-pillars">
+          <div class="pillar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="14" height="14"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            <div class="pillar-text">Quantitative Thinker</div>
+          </div>
+          <div class="pillar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="14" height="14"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            <div class="pillar-text">Problem Solver</div>
+          </div>
+          <div class="pillar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="14" height="14"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <div class="pillar-text">Africa-Focused</div>
+          </div>
+          <div class="pillar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="14" height="14"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            <div class="pillar-text">Research-Driven</div>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn-primary">
+          <span>Download CV</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" data-animate>
+    <div class="section-inner column">
+      <div class="section-label center">Skills &amp; Expertise</div>
+      <h2 class="section-title center">What I Bring to the <em>Table</em></h2>
+      <p class="section-sub">A blend of technical depth and financial intuition built through rigorous coursework and self-driven learning.</p>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="24" height="24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+          </div>
+          <h3>Financial Modelling</h3>
+          <p>DCF, LBO, Monte Carlo simulations, Black-Scholes, binomial trees, and scenario analysis for investment decisions.</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+          <span class="skill-pct">88%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="24" height="24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Python &amp; R</h3>
+          <p>NumPy, Pandas, SciPy, Matplotlib, ggplot2 — quantitative data analysis, financial computing, and statistical modelling.</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="82"></div></div>
+          <span class="skill-pct">82%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="24" height="24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Risk Management</h3>
+          <p>VaR, CVaR, stress testing, credit risk modelling, and portfolio optimisation using Modern Portfolio Theory.</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+          <span class="skill-pct">85%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="24" height="24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3>Derivatives &amp; Pricing</h3>
+          <p>Options, futures, swaps pricing. Greeks: Delta, Gamma, Theta, Vega — mastery of exotic instruments and hedging strategies.</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="78"></div></div>
+          <span class="skill-pct">78%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="24" height="24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3>Machine Learning in Finance</h3>
+          <p>Regression, classification, neural networks for price prediction, fraud detection, and credit scoring models.</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+          <span class="skill-pct">75%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="24" height="24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3>Excel &amp; Bloomberg</h3>
+          <p>Advanced Excel (VBA macros, pivot tables, financial functions), Bloomberg Terminal analysis and data extraction.</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+          <span class="skill-pct">90%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="24" height="24"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg>
+          </div>
+          <h3>Stochastic Calculus</h3>
+          <p>Ito's lemma, Brownian motion, SDEs — the mathematical backbone of modern quantitative finance and derivatives pricing.</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+          <span class="skill-pct">80%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="24" height="24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <h3>Corporate Finance</h3>
+          <p>Capital budgeting, WACC, capital structure theory, M&amp;A valuation, and comprehensive financial statement analysis.</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="86"></div></div>
+          <span class="skill-pct">86%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="24" height="24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          </div>
+          <h3>FinTech &amp; Blockchain</h3>
+          <p>DeFi concepts, smart contracts basics, mobile money ecosystems, and Africa's growing digital payment innovations.</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="70"></div></div>
+          <span class="skill-pct">70%</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" data-animate>
+    <div class="section-inner column">
+      <div class="section-label center">Portfolio</div>
+      <h2 class="section-title center">Projects That <em>Prove</em> the Skill</h2>
+      <p class="section-sub">Academic and personal projects where theory meets practice.</p>
+
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80" alt="Stock Market Model" />
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span>Python</span><span>Monte Carlo</span><span>NSE</span></div>
+            <h3>NSE Stock Portfolio Optimiser</h3>
+            <p>Markowitz mean-variance optimiser for the Nairobi Securities Exchange, identifying the efficient frontier for top 20 NSE equities.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="Risk Dashboard" />
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span>R</span><span>VaR</span><span>Risk</span></div>
+            <h3>Credit Risk Scorecard</h3>
+            <p>Logistic regression model scoring loan default probability for Kenya's microfinance sector.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1642790551116-18e150f248e5?w=600&q=80" alt="Options Pricing" />
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span>Python</span><span>Black-Scholes</span><span>Greeks</span></div>
+            <h3>Options Pricing Calculator</h3>
+            <p>Black-Scholes and binomial tree pricing tool with real-time Greeks dashboard for equity options.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1559526324-593bc073d938?w=600&q=80" alt="Forex" />
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span>ML</span><span>Forex</span><span>LSTM</span></div>
+            <h3>KES/USD Rate Predictor</h3>
+            <p>LSTM neural network forecasting the Kenya Shilling–US Dollar rate, trained on 5 years of CBK data.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80" alt="Valuation" />
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span>Excel</span><span>VBA</span><span>DCF</span></div>
+            <h3>SME Valuation Toolkit</h3>
+            <p>Excel-based DCF and comparable analysis toolkit for East African small and medium enterprises seeking funding.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <span>Financial Engineering</span><span class="dot-sep">&#10022;</span>
+      <span>Quantitative Analysis</span><span class="dot-sep">&#10022;</span>
+      <span>Risk Modelling</span><span class="dot-sep">&#10022;</span>
+      <span>JKUAT</span><span class="dot-sep">&#10022;</span>
+      <span>Options Pricing</span><span class="dot-sep">&#10022;</span>
+      <span>Python</span><span class="dot-sep">&#10022;</span>
+      <span>Machine Learning</span><span class="dot-sep">&#10022;</span>
+      <span>African Markets</span><span class="dot-sep">&#10022;</span>
+      <span>Financial Engineering</span><span class="dot-sep">&#10022;</span>
+      <span>Quantitative Analysis</span><span class="dot-sep">&#10022;</span>
+      <span>Risk Modelling</span><span class="dot-sep">&#10022;</span>
+      <span>JKUAT</span><span class="dot-sep">&#10022;</span>
+      <span>Options Pricing</span><span class="dot-sep">&#10022;</span>
+      <span>Python</span><span class="dot-sep">&#10022;</span>
+      <span>Machine Learning</span><span class="dot-sep">&#10022;</span>
+      <span>African Markets</span><span class="dot-sep">&#10022;</span>
+    </div>
+  </div>
+
+  <section id="education" data-animate>
+    <div class="section-inner column">
+      <div class="section-label center">Background</div>
+      <h2 class="section-title center">Education &amp; <em>Achievements</em></h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">2023 – Present</div>
+          <div class="tl-card">
+            <div class="tl-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="20" height="20"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <h3>BSc Financial Engineering</h3>
+            <span class="tl-school">Jomo Kenyatta University of Agriculture &amp; Technology (JKUAT)</span>
+            <p>Currently in Year 2. Coursework includes Stochastic Calculus, Financial Derivatives, Econometrics, Numerical Methods in Finance, Corporate Finance, and Financial Computing.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">2024</div>
+          <div class="tl-card">
+            <div class="tl-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="20" height="20"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <h3>Financial Markets — Certificate</h3>
+            <span class="tl-school">Yale University / Coursera</span>
+            <p>Robert Shiller's Financial Markets course covering behavioural finance, risk management, and the role of financial institutions.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">2023</div>
+          <div class="tl-card">
+            <div class="tl-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="20" height="20"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Python for Finance — Certification</h3>
+            <span class="tl-school">Coursera / University of Michigan</span>
+            <p>Comprehensive training in Python for quantitative finance covering pandas, NumPy, portfolio analysis, and algorithmic trading basics.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">2019 – 2023</div>
+          <div class="tl-card">
+            <div class="tl-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="20" height="20"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3>Kenya Certificate of Secondary Education</h3>
+            <span class="tl-school">Bishop Gatimu Ngandu Girls High School &mdash; Class of 2023</span>
+            <p>Achieved an A- grade with distinctions in Mathematics and Sciences. School captain and Debate Club president.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" data-animate>
+    <div class="section-inner column">
+      <div class="section-label center">Get In Touch</div>
+      <h2 class="section-title center">Let's Build Something <em>Great</em></h2>
+      <p class="section-sub">Open to internships, research collaborations, project partnerships, and mentorship opportunities.</p>
+
+      <div class="contact-grid">
+
+        <div class="contact-left">
+          <div class="contact-card">
+
+            <div class="contact-info-item">
+              <div class="ci-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="17" height="17"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div class="ci-label">Email</div>
+                <div class="ci-value"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="5d373c3e363134333873363c2f342836341d2e2928393833292e733736283c29733c3e733638">[email&#160;protected]</a></div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="ci-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="17" height="17"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div>
+                <div class="ci-label">LinkedIn</div>
+                <div class="ci-value">linkedin.com/in/jackline-kariuki</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="ci-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="17" height="17"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </div>
+              <div>
+                <div class="ci-label">GitHub</div>
+                <div class="ci-value">github.com/jacklinekariuki</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="ci-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="17" height="17"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="ci-label">Location</div>
+                <div class="ci-value">Nairobi, Kenya</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="Internship Opportunity" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="4" placeholder="Hello Jackline, I'd love to..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="20 6 9 17 4 12"/></svg>
+              Message sent! Jackline will get back to you soon.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="Jackie-logo.png" alt="Jackline Kariuki" class="footer-logo-img" />
+      </div>
+      <p class="footer-tagline">Jackline Kariuki — Financial Engineer in the Making</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2025 Jackline Kariuki &nbsp;&mdash;&nbsp; Built with passion from Nairobi.</p>
+    </div>
+  </footer>
+
+  <script src="Script.js"></script>
+</body>
+</html>
